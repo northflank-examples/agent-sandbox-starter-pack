@@ -16,6 +16,7 @@ A directory of the places you can run AI agent sandboxes: what isolation each us
 | [Modal Sandboxes](https://modal.com/docs/guide/sandboxes) | gVisor or VM runtime (Modal chooses if unset) | Python; JavaScript and Go (beta) | Up to 24 h | Volumes, filesystem snapshots | No | Yes |
 | [Northflank](https://northflank.com/docs/v1/application/sandboxes/quickstart) | Kata Containers microVM (CPU); gVisor (GPU) | Python and JS/TS SDKs, REST API, CLI | No limit | Volumes; pause/resume | Yes, self-serve BYOC (AWS, GCP, Azure, Oracle, Civo, CoreWeave, and more) | Yes |
 | [Sprites (Fly.io)](https://docs.fly.io/sprites) | microVM | JS/TS, Go, Python, Elixir SDKs; CLI, REST API, MCP | No limit (persistent) | Persistent disk, checkpoints | No | No |
+| [Tuist Sandboxes](https://tuist.dev/en/docs/guides/features/sandboxes) | Virtual machine per sandbox: Linux, or macOS on Apple silicon with Xcode | CLI, REST API, MCP; TypeScript adapters for the [Vercel AI SDK](https://tuist.dev/en/docs/guides/features/sandboxes/ai-sdk) and [Mastra](https://tuist.dev/en/docs/guides/features/sandboxes/mastra) | Configurable lifetime, [extendable](https://tuist.dev/en/docs/guides/features/sandboxes#cli-tasks) | Pause/resume keeps files and build products; archived with their files when their lifetime ends | Not documented | Not documented |
 | [Vercel Sandbox](https://vercel.com/docs/sandbox) | Firecracker microVM | TypeScript, Python, CLI | Plan-dependent (45 min Hobby / 24 h Pro) | Persistent by default (saved on stop), snapshots, Drives | No | No |
 
 Session and persistence details are summarised from each provider's docs as tracked in [agent-sandbox-pricing](https://github.com/northflank-examples/agent-sandbox-pricing/tree/main/providers); check the linked docs before relying on a limit.
@@ -43,6 +44,10 @@ Sandboxes are Northflank deployment services running in Kata Containers microVMs
 ### Sprites (Fly.io)
 
 Persistent microVMs that pause automatically when idle and resume on demand, billed on actual usage, with JavaScript, Go, Python and Elixir SDKs. Suited to long-lived agent environments rather than thousands of short tasks.
+
+### Tuist Sandboxes
+
+[Virtual machines](https://tuist.dev/en/docs/guides/features/sandboxes#security) on [Linux or macOS on Apple silicon with Xcode](https://tuist.dev/en/docs/guides/features/sandboxes#platforms) and its simulators, so agents can build, test and run iOS and Mac apps. Sandboxes pause when idle and resume with their files, build products and installed tools, and Macs can boot with a repository [already cloned and built](https://tuist.dev/en/docs/guides/features/sandboxes#ready-macs). Driven by the CLI, the REST API, an MCP server, or TypeScript adapters for the Vercel AI SDK and Mastra; [Amp](https://tuist.dev/en/docs/guides/features/sandboxes/amp) and [Claude](https://tuist.dev/en/docs/guides/features/sandboxes/claude) sessions can also run in them. Sandboxes can reach the internet.
 
 ### Vercel Sandbox
 
