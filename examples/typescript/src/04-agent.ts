@@ -70,7 +70,7 @@ try {
       "estimating them. Keep programs short and print the results you need.",
     tools: [runCode],
     messages: [{ role: "user", content: task }],
-  } as Parameters<typeof anthropic.beta.messages.toolRunner>[0]);
+  });
 
   const final = await runner;
   if (final.stop_reason === "refusal") {

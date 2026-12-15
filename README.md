@@ -158,7 +158,7 @@ npm run cleanup             # list (and with -- --yes, delete) leftover sbx-* sa
 
 | Provider | Isolation | SDKs / interfaces | Run in your own cloud | Notes |
 | --- | --- | --- | --- | --- |
-| [Northflank](https://northflank.com/docs/v1/application/sandboxes/quickstart) | Kata Containers microVM (CPU); gVisor (GPU) | Python and JS/TS SDKs, REST API, CLI | Yes, self-serve BYOC (AWS, GCP, Azure, Oracle, CoreWeave, Civo, and more) | No time limit on how long a sandbox runs. Optional persistent volumes, GPU sandboxes, and public HTTPS ports |
+| [Northflank](https://northflank.com/docs/v1/application/sandboxes/quickstart) | Cloud Hypervisor microVM (CPU); gVisor (GPU) | Python and JS/TS SDKs, REST API, CLI | Yes, self-serve BYOC (AWS, GCP, Azure, Oracle, CoreWeave, Civo, and more) | No time limit on how long a sandbox runs. Optional persistent volumes, GPU sandboxes, and public HTTPS ports |
 | [E2B](https://docs.e2b.dev/) | Firecracker microVM | Python, JS/TS, CLI | Enterprise | Open-source runtime; pause/resume |
 | [Daytona](https://www.daytona.io/docs) | Containers by default; optional VMs | Python, TypeScript, Ruby, Go, Java; CLI | Custom regions / own compute | Auto-stop after idle by default |
 | [Modal Sandboxes](https://modal.com/docs/guide/sandboxes) | gVisor or VM runtime (Modal chooses if unset) | Python (plus JS and Go in beta) | No | Part of Modal's serverless platform |

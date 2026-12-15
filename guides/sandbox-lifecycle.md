@@ -60,7 +60,7 @@ This table describes container- and Kubernetes-style platforms such as Northflan
 
 ## Lifecycle on Northflank, step by step
 
-On Northflank a sandbox is a **deployment service**. On the managed cloud it runs in a Kata Containers microVM by default. Using the [JS client](https://www.npmjs.com/package/@northflank/js-client) (the [Python SDK](https://northflank.com/docs/v1/api/use-the-python-client) mirrors these calls with snake_case keyword arguments such as `project_id` and `service_id`, and request bodies passed as `data=` keep the API's camelCase field names; exec and file copy are `exec.run_service_command` / `exec.open_service_session` and `files.upload` / `files.download`):
+On Northflank a sandbox is a **deployment service**. On the managed cloud it runs in a microVM (Cloud Hypervisor) by default. Using the [JS client](https://www.npmjs.com/package/@northflank/js-client) (the [Python SDK](https://northflank.com/docs/v1/api/use-the-python-client) mirrors these calls with snake_case keyword arguments such as `project_id` and `service_id`, and request bodies passed as `data=` keep the API's camelCase field names; exec and file copy are `exec.run_service_command` / `exec.open_service_session` and `files.upload` / `files.download`):
 
 **Create** (an image plus a long-running command so you can exec into it):
 

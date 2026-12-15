@@ -11,7 +11,7 @@ A model that can only talk has to guess at anything that needs computing. Give i
 
 This tutorial uses Claude through the Anthropic SDK's tool runner, in TypeScript and Python, but the pattern works with any model or framework that supports tool calling: **a tool whose implementation is "run this in the sandbox".** The finished scripts are [`04-agent.ts`](../../examples/typescript/src/04-agent.ts) and [`agent.py`](../../examples/python/agent.py).
 
-**Prerequisites:** [Create your first sandbox](../create-your-first-sandbox/README.md) and [Execute AI-generated code safely](../execute-code-in-a-sandbox/README.md), plus an [Anthropic API key](https://platform.claude.com/settings/keys).
+**Prerequisites:** [Create your first sandbox](../create-your-first-sandbox/README.md) and [Execute AI-generated code safely](../execute-code-in-a-sandbox/README.md), plus an [Anthropic API key](https://platform.claude.com/keys/api-keys).
 
 ## Step 1: Decide where each part runs
 
