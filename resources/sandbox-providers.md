@@ -2,7 +2,7 @@
 
 A directory of the places you can run AI agent sandboxes: what isolation each uses, which SDKs it ships, and where to find working examples. For **prices**, see the companion [agent-sandbox-pricing](https://github.com/northflank-examples/agent-sandbox-pricing) repository, which tracks rates and workload costs with sources.
 
-**Last reviewed:** 2026-10-21. Providers change quickly; each entry links to the vendor's own docs, which win if anything here disagrees. Corrections via [pull request](../CONTRIBUTING.md) are welcome, including from vendors.
+**Last reviewed:** 2026-12-15. Providers change quickly; each entry links to the vendor's own docs, which win if anything here disagrees. Corrections via [pull request](../CONTRIBUTING.md) are welcome, including from vendors.
 
 > **Disclosure:** maintained by Northflank, which is listed below. Entries are in alphabetical order after the summary table.
 
@@ -14,7 +14,7 @@ A directory of the places you can run AI agent sandboxes: what isolation each us
 | [Daytona](https://www.daytona.io/docs) | Containers by default; optional VMs | Python, TypeScript, Go, Java, Ruby, CLI, REST API | No limit (auto-stop after idle by default) | Yes; stopped sandboxes archived after a period | Custom regions / own compute | Yes (NVIDIA/AMD, up to 8 per sandbox; GPU sandboxes are ephemeral) |
 | [E2B](https://docs.e2b.dev/) | Firecracker microVM | Python, JS/TS, CLI | Plan-dependent (1 h Hobby / 24 h Pro) | Pause/resume (filesystem + memory), snapshots, volumes | Enterprise | No (CPU-only) |
 | [Modal Sandboxes](https://modal.com/docs/guide/sandboxes) | gVisor or VM runtime (Modal chooses if unset) | Python; JavaScript and Go (beta) | Up to 24 h | Volumes, filesystem snapshots | No | Yes |
-| [Northflank](https://northflank.com/docs/v1/application/sandboxes/quickstart) | Kata Containers microVM (CPU); gVisor (GPU) | Python and JS/TS SDKs, REST API, CLI | No limit | Volumes; pause/resume | Yes, self-serve BYOC (AWS, GCP, Azure, Oracle, Civo, CoreWeave, and more) | Yes |
+| [Northflank](https://northflank.com/docs/v1/application/sandboxes/quickstart) | Cloud Hypervisor microVM (CPU); gVisor (GPU) | Python and JS/TS SDKs, REST API, CLI | No limit | Volumes; pause/resume | Yes, self-serve BYOC (AWS, GCP, Azure, Oracle, Civo, CoreWeave, and more) | Yes |
 | [Sprites (Fly.io)](https://docs.fly.io/sprites) | microVM | JS/TS, Go, Python, Elixir SDKs; CLI, REST API, MCP | No limit (persistent) | Persistent disk, checkpoints | No | No |
 | [Vercel Sandbox](https://vercel.com/docs/sandbox) | Firecracker microVM | TypeScript, Python, CLI | Plan-dependent (45 min Hobby / 24 h Pro) | Persistent by default (saved on stop), snapshots, Drives | No | No |
 
@@ -38,7 +38,7 @@ Sandboxes on Modal's serverless platform, defined in Python (with JavaScript and
 
 ### Northflank
 
-Sandboxes are Northflank deployment services running in Kata Containers microVMs on the managed cloud (gVisor for GPU workloads), with no session limit, volumes, public or private ports, GPUs, and self-serve **bring your own cloud** so sandboxes can run inside your AWS, GCP, Azure or other account. Driven by the Python SDK, the JS/TS client, the REST API or the CLI. This repository's [examples](../examples/) use it.
+Sandboxes are Northflank deployment services running in microVMs on Cloud Hypervisor on the managed cloud (gVisor for GPU workloads), with no session limit, volumes, public or private ports, GPUs, and self-serve **bring your own cloud** so sandboxes can run inside your AWS, GCP, Azure or other account. Driven by the Python SDK, the JS/TS client, the REST API or the CLI. This repository's [examples](../examples/) use it.
 
 ### Sprites (Fly.io)
 

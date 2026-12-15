@@ -56,7 +56,7 @@ What the attacker wants, and what stops them:
 
 Use a boundary that doesn't share the host kernel for hostile code: a microVM (Firecracker, Kata Containers) or gVisor. Inside it, still run as a non-root user where your workload allows, because defence in depth makes every later step harder. Never run sandboxes `--privileged`, never mount the container runtime socket, and don't mount host paths.
 
-On Northflank's managed cloud, every sandbox (a deployment service) runs in its own Kata Containers microVM by default; GPU workloads use gVisor ([docs](https://northflank.com/docs/v1/application/sandboxes/sandboxes-on-northflank-cloud)).
+On Northflank's managed cloud, every sandbox (a deployment service) runs in its own microVM (Cloud Hypervisor) by default; GPU workloads use gVisor ([docs](https://northflank.com/docs/v1/application/sandboxes/sandboxes-on-northflank-cloud)).
 
 ## 2. Keep credentials out of the sandbox
 
